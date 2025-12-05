@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Happy Rooms - Hotel HTML Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">  
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class=" bg-white p-0">
+        <!-- Spinner Start -->
+        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Loading...</span>
+            </div>
+        </div>
+        <!-- Spinner End -->
+
+        <!-- Header Start -->
+    <div class="container-fluid bg-dark px-0">
+    <div class="row gx-0">
+        <!-- LEFT LOGO -->
+        <div class="col-lg-2 bg-dark d-none d-lg-block">
+            <a href="index.html" 
+               class="navbar-brand w-100 h-100 m-0 p-0 d-flex flex-column align-items-center justify-content-center">
+                <!-- <h1 class="m-0 text-primary text-uppercase">Happy Hotel</h1>
+                  -->
+                <img src="./img/logo.png" class="w-25" alt="">
+                <h5 class="text-white">Happy Rooms</h5>
+            </a>
+        </div>
+
+        <!-- RIGHT SECTION -->
+        <div class="col-lg-10">
+            
+            <!-- TOP STRIP (similar to OYO blue bar) -->
+            <div class="row gx-0 bg-white d-none d-lg-flex align-items-center">
+
+                <!-- Become Member + For Business + List Property -->
+                <div class="col-lg-7 px-4 d-flex align-items-center">
+
+                    <div class="d-inline-flex align-items-center py-2 me-4">
+                        <i class="fa fa-star text-primary me-2"></i>
+                        <p class="mb-0 small">Become a Member <br><span class="text-muted">Extra 10% off</span></p>
+                    </div>
+
+                    <div class="d-inline-flex align-items-center py-2 me-4">
+                        <i class="fa fa-briefcase text-primary me-2"></i>
+                        <p class="mb-0 small">Hotel for Business <br><span class="text-muted">Trusted by 5000+</span></p>
+                    </div>
+
+                    <div class="d-inline-flex align-items-center py-2">
+                        <i class="fa fa-building text-primary me-2"></i>
+                        <p class="mb-0 small">List your Property <br><span class="text-muted">Earn in 30 mins</span></p>
+                    </div>
+                </div>
+
+                <!-- Phone + Language + Login -->
+                <div class="col-lg-5 px-4 text-end d-flex justify-content-end align-items-center">
+
+                    <div class="d-inline-flex align-items-center py-2 me-4">
+                        <i class="fa fa-phone text-primary me-2"></i>
+                        <p class="mb-0 small">0124-6201611 <br><span class="text-muted">Call us</span></p>
+                    </div>
+
+                    <div class="d-inline-flex align-items-center py-2 me-4">
+                        <i class="fa fa-globe text-primary me-2"></i>
+                        <p class="mb-0 small">English</p>
+                    </div>
+
+                    <div class="d-inline-flex align-items-center py-2">
+                        <i class="fa fa-user text-primary me-2"></i>
+                        <p class="mb-0 small">Login / Signup</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- MAIN NAVBAR -->
+            <nav class="navbar navbar-expand-lg bg-dark navbar-dark p-3 p-lg-0">
+                <a href="index.html" class="navbar-brand d-block d-lg-none">
+                    <h1 class="m-0 text-primary text-uppercase">Happy Hotel</h1>
+                </a>
+
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+
+                    <!-- NAV LINKS -->
+                    <div class="navbar-nav mr-auto py-0">
+
+    <!-- BANGALORE -->
+    <div class="nav-item dropdown">
+        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+            Bangalore
+        </a>
+        <div class="dropdown-menu m-0">
+            <h6 class="dropdown-header">Popular Localities</h6>
+            <a class="dropdown-item" href="#">Koramangala</a>
+            <a class="dropdown-item" href="#">Rajaji Nagar</a>
+            <a class="dropdown-item" href="#">MG Road</a>
+            <a class="dropdown-item" href="#">Indiranagar</a>
+            <a class="dropdown-item" href="#">Majestic</a>
+            <a class="dropdown-item" href="#">Jayanagar</a>
+            <a class="dropdown-item" href="#">Madiwala</a>
+            <a class="dropdown-item" href="#">Yesvantpur Railway Station</a>
+            <a class="dropdown-item" href="#">Marathahalli</a>
+            <a class="dropdown-item" href="#">Tin Factory</a>
+            <a class="dropdown-item" href="#">All of Bangalore</a>
+        </div>
+    </div>
+
+    <!-- CHENNAI -->
+    <div class="nav-item dropdown">
+        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+            Chennai
+        </a>
+        <div class="dropdown-menu m-0">
+            <h6 class="dropdown-header">Popular Localities</h6>
+            <a class="dropdown-item" href="#">Chennai Central Railway Station</a>
+            <a class="dropdown-item" href="#">T Nagar</a>
+            <a class="dropdown-item" href="#">Koyambedu</a>
+            <a class="dropdown-item" href="#">ECR – East Coast Road</a>
+            <a class="dropdown-item" href="#">Mount Road</a>
+            <a class="dropdown-item" href="#">Ramapuram</a>
+            <a class="dropdown-item" href="#">Chennai Egmore Railway Station</a>
+            <a class="dropdown-item" href="#">Porur</a>
+            <a class="dropdown-item" href="#">Anna Nagar</a>
+            <a class="dropdown-item" href="#">Velachery</a>
+            <a class="dropdown-item" href="#">All of Chennai</a>
+        </div>
+    </div>
+
+    <!-- DELHI -->
+    <div class="nav-item dropdown">
+        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+            Delhi
+        </a>
+        <div class="dropdown-menu m-0">
+            <h6 class="dropdown-header">Popular Localities</h6>
+            <a class="dropdown-item" href="#">Paharganj</a>
+            <a class="dropdown-item" href="#">Karol Bagh</a>
+            <a class="dropdown-item" href="#">Janakpuri</a>
+            <a class="dropdown-item" href="#">Dwarka, New Delhi</a>
+            <a class="dropdown-item" href="#">Indira Gandhi International Airport</a>
+            <a class="dropdown-item" href="#">Mahipalpur</a>
+            <a class="dropdown-item" href="#">Saket</a>
+            <a class="dropdown-item" href="#">New Delhi Railway Station</a>
+            <a class="dropdown-item" href="#">Lajpat Nagar</a>
+            <a class="dropdown-item" href="#">Mayapuri</a>
+            <a class="dropdown-item" href="#">All of Delhi</a>
+        </div>
+    </div>
+
+    <!-- GURGAON -->
+    <div class="nav-item dropdown">
+        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+            Gurgaon
+        </a>
+        <div class="dropdown-menu m-0">
+            <h6 class="dropdown-header">Popular Localities</h6>
+            <a class="dropdown-item" href="#">Sector 14</a>
+            <a class="dropdown-item" href="#">Medanta Hospital</a>
+            <a class="dropdown-item" href="#">Sector 38</a>
+            <a class="dropdown-item" href="#">Huda City Center Metro</a>
+            <a class="dropdown-item" href="#">Golf Course Road</a>
+            <a class="dropdown-item" href="#">Sikanderpur</a>
+            <a class="dropdown-item" href="#">IFFCO Chowk</a>
+            <a class="dropdown-item" href="#">Sector 83</a>
+            <a class="dropdown-item" href="#">Gurgaon Bus Stand</a>
+            <a class="dropdown-item" href="#">Guru Dronacharya Metro</a>
+            <a class="dropdown-item" href="#">All of Gurgaon</a>
+        </div>
+    </div>
+
+    <!-- HYDERABAD -->
+    <div class="nav-item dropdown">
+        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+            Hyderabad
+        </a>
+        <div class="dropdown-menu m-0">
+            <h6 class="dropdown-header">Popular Localities</h6>
+            <a class="dropdown-item" href="#">Secunderabad Railway Station</a>
+            <a class="dropdown-item" href="#">Gachibowli</a>
+            <a class="dropdown-item" href="#">Ameerpet</a>
+            <a class="dropdown-item" href="#">Kukatpally</a>
+            <a class="dropdown-item" href="#">Madhapur</a>
+            <a class="dropdown-item" href="#">Begumpet</a>
+            <a class="dropdown-item" href="#">Rajiv Gandhi International Airport</a>
+            <a class="dropdown-item" href="#">Chanda Nagar</a>
+            <a class="dropdown-item" href="#">LB Nagar</a>
+            <a class="dropdown-item" href="#">Kondapur</a>
+            <a class="dropdown-item" href="#">All of Hyderabad</a>
+        </div>
+    </div>
+
+    <!-- KOLKATA -->
+    <div class="nav-item dropdown">
+        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+            Kolkata
+        </a>
+        <div class="dropdown-menu m-0">
+            <h6 class="dropdown-header">Popular Localities</h6>
+            <a class="dropdown-item" href="#">Howrah Railway Station</a>
+            <a class="dropdown-item" href="#">Kolkata International Airport</a>
+            <a class="dropdown-item" href="#">Chinar Park</a>
+            <a class="dropdown-item" href="#">Park Street</a>
+            <a class="dropdown-item" href="#">Near Acropolis Mall</a>
+            <a class="dropdown-item" href="#">Esplanade Metro Station</a>
+            <a class="dropdown-item" href="#">Barasat</a>
+            <a class="dropdown-item" href="#">Dum Dum Airport Gate 1</a>
+            <a class="dropdown-item" href="#">New Town</a>
+            <a class="dropdown-item" href="#">Sector 5 Salt Lake City</a>
+            <a class="dropdown-item" href="#">All of Kolkata</a>
+        </div>
+    </div>
+
+    <!-- MUMBAI -->
+    <div class="nav-item dropdown">
+        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+            Mumbai
+        </a>
+        <div class="dropdown-menu m-0">
+            <h6 class="dropdown-header">Popular Localities</h6>
+            <a class="dropdown-item" href="#">Andheri West</a>
+            <a class="dropdown-item" href="#">Andheri East</a>
+            <a class="dropdown-item" href="#">Thane</a>
+            <a class="dropdown-item" href="#">Chhatrapati Shivaji International Airport</a>
+            <a class="dropdown-item" href="#">Bandra Kurla Complex</a>
+            <a class="dropdown-item" href="#">Saki Naka</a>
+            <a class="dropdown-item" href="#">Bandra</a>
+            <a class="dropdown-item" href="#">Colaba</a>
+            <a class="dropdown-item" href="#">Mumbai CST Railway Station</a>
+            <a class="dropdown-item" href="#">Dadar</a>
+            <a class="dropdown-item" href="#">All of Mumbai</a>
+        </div>
+    </div>
+
+    <!-- NOIDA -->
+    <div class="nav-item dropdown">
+        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+            Noida
+        </a>
+        <div class="dropdown-menu m-0">
+            <h6 class="dropdown-header">Popular Localities</h6>
+            <a class="dropdown-item" href="#">Sector 62</a>
+            <a class="dropdown-item" href="#">Pari Chowk</a>
+            <a class="dropdown-item" href="#">Sector 18</a>
+            <a class="dropdown-item" href="#">Greater Noida</a>
+            <a class="dropdown-item" href="#">Khora Colony</a>
+            <a class="dropdown-item" href="#">Noida City Centre</a>
+            <a class="dropdown-item" href="#">Sector 55</a>
+            <a class="dropdown-item" href="#">Sector 15 Noida</a>
+            <a class="dropdown-item" href="#">Sector 58</a>
+            <a class="dropdown-item" href="#">Sec 62 Fortis Hospital</a>
+            <a class="dropdown-item" href="#">All of Noida</a>
+        </div>
+    </div>
+
+    <!-- PUNE -->
+    <div class="nav-item dropdown">
+        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+            Pune
+        </a>
+        <div class="dropdown-menu m-0">
+            <h6 class="dropdown-header">Popular Localities</h6>
+            <a class="dropdown-item" href="#">Baner</a>
+            <a class="dropdown-item" href="#">Hadapsar</a>
+            <a class="dropdown-item" href="#">Pimpri Chinchwad</a>
+            <a class="dropdown-item" href="#">Viman Nagar</a>
+            <a class="dropdown-item" href="#">Shivaji Nagar</a>
+            <a class="dropdown-item" href="#">Wakad</a>
+            <a class="dropdown-item" href="#">Chandan Nagar</a>
+            <a class="dropdown-item" href="#">Swargate</a>
+            <a class="dropdown-item" href="#">Kharadi</a>
+            <a class="dropdown-item" href="#">Koregaon Park</a>
+            <a class="dropdown-item" href="#">All of Pune</a>
+        </div>
+    </div>
+    <div class="btn btn-primary rounded-0 py-1 d-flex align-items-center justify-content-between">
+        
+        
+       <div class="nav-item ">
+        <a href="room.html" class="nav-link">
+            Rooms
+        </a>
+      </div>
+      <div class="nav-item  ">
+        <a href="about.html" class="nav-link">
+            About Us
+        </a>
+      </div>
+      <div class="nav-item ">
+        <a href="contact.html" class="nav-link">
+            Contact Us
+        </a>
+      </div>
+      </div>
+</div>
+
+
+                    <!-- CTA BUTTON -->
+                    <!-- <a href="#" class="btn btn-primary rounded-0 py-4 px-md-5 d-none d-lg-block">
+                        Call Us  <i class="fa fa-arrow-right ms-3"></i>
+                    </a> -->
+
+                </div>
+            </nav>
+
+        </div>
+    </div>
+</div>
+        <!-- Header End -->
+
+
+        <!-- Page Header Start -->
+        <div class="container-fluid page-header mb-5 p-0" style="background-image: url(img/carousel-1.jpg);">
+            <div class="container-fluid page-header-inner py-5">
+                <div class="container text-center pb-5">
+                    <h1 class="display-3 text-white mb-3 animated slideInDown">Contact</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center text-uppercase">
+                            <li class="breadcrumb-item"><a href="#">Home</a></li>
+                            <li class="breadcrumb-item"><a href="#">Pages</a></li>
+                            <li class="breadcrumb-item text-white active" aria-current="page">Contact</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+        <!-- Page Header End -->
+
+
+        <!-- Booking Start -->
+        <div class="container-fluid booking pb-5 wow fadeIn" data-wow-delay="0.1s">
+            <div class="container">
+                <div class="bg-white shadow" style="padding: 35px;">
+                    <div class="row g-2">
+                        <div class="col-md-10">
+                            <div class="row g-2">
+                                <div class="col-md-3">
+                                    <div class="date" id="date1" data-target-input="nearest">
+                                        <input type="text" class="form-control datetimepicker-input"
+                                            placeholder="Check in" data-target="#date1" data-toggle="datetimepicker" />
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="date" id="date2" data-target-input="nearest">
+                                        <input type="text" class="form-control datetimepicker-input" placeholder="Check out" data-target="#date2" data-toggle="datetimepicker"/>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <select class="form-select">
+                                        <option selected>Adult</option>
+                                        <option value="1">Adult 1</option>
+                                        <option value="2">Adult 2</option>
+                                        <option value="3">Adult 3</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-3">
+                                    <select class="form-select">
+                                        <option selected>Child</option>
+                                        <option value="1">Child 1</option>
+                                        <option value="2">Child 2</option>
+                                        <option value="3">Child 3</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <button class="btn btn-primary w-100">Submit</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Booking End -->
+
+
+        <!-- Contact Start -->
+        <div class="container-xxl py-5">
+            <div class="container">
+                <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                    <h6 class="section-title text-center text-primary text-uppercase">Contact Us</h6>
+                    <h1 class="mb-5"><span class="text-primary text-uppercase">Contact</span> For Any Query</h1>
+                </div>
+                <div class="row g-4">
+                    <div class="col-12">
+                        <div class="row gy-4">
+                            <div class="col-md-4">
+                                <h6 class="section-title text-start text-primary text-uppercase">Booking</h6>
+                                <p><i class="fa fa-envelope-open text-primary me-2"></i>book@example.com</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="section-title text-start text-primary text-uppercase">General</h6>
+                                <p><i class="fa fa-envelope-open text-primary me-2"></i>info@example.com</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="section-title text-start text-primary text-uppercase">Technical</h6>
+                                <p><i class="fa fa-envelope-open text-primary me-2"></i>tech@example.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 wow fadeIn" data-wow-delay="0.1s">
+                        <iframe class="position-relative rounded w-100 h-100"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3001156.4288297426!2d-78.01371936852176!3d42.72876761954724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4ccc4bf0f123a5a9%3A0xddcfc6c1de189567!2sNew%20York%2C%20USA!5e0!3m2!1sen!2sbd!4v1603794290143!5m2!1sen!2sbd"
+                            frameborder="0" style="min-height: 350px; border:0;" allowfullscreen="" aria-hidden="false"
+                            tabindex="0"></iframe>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="wow fadeInUp" data-wow-delay="0.2s">
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="text" class="form-control" id="name" placeholder="Your Name">
+                                            <label for="name">Your Name</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="email" class="form-control" id="email" placeholder="Your Email">
+                                            <label for="email">Your Email</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-floating">
+                                            <input type="text" class="form-control" id="subject" placeholder="Subject">
+                                            <label for="subject">Subject</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-floating">
+                                            <textarea class="form-control" placeholder="Leave a message here" id="message" style="height: 150px"></textarea>
+                                            <label for="message">Message</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button class="btn btn-primary w-100 py-3" type="submit">Send Message</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Contact End -->
+
+
+        <!-- Newsletter Start -->
+        <div class="container newsletter mt-5 wow fadeIn" data-wow-delay="0.1s">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 border rounded p-1">
+                    <div class="border rounded text-center p-1">
+                        <div class="bg-white rounded text-center p-5">
+                            <h4 class="mb-4">Subscribe Our <span class="text-primary text-uppercase">Newsletter</span></h4>
+                            <div class="position-relative mx-auto" style="max-width: 400px;">
+                                <input class="form-control w-100 py-3 ps-4 pe-5" type="text" placeholder="Enter your email">
+                                <button type="button" class="btn btn-primary py-2 px-3 position-absolute top-0 end-0 mt-2 me-2">Submit</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Newsletter Start -->
+        
+
+        <!-- Footer Start -->
+          <div class="container-fluid bg-dark text-light footer wow fadeIn" data-wow-delay="0.1s">
+            <div class="container pb-5">
+                <div class="row g-5">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bg-primary rounded p-4">
+                            <a href="index.html">
+                                <img src="./img/logo.png" class="w-25" alt="">
+                                <h5 class="text-black text-uppercase mb-3">Happy Rooms</h5></a>
+                            <p class="text-black mb-0">
+                                    Happy Rooms Hotel – where comfort, care, and convenience come together to make every stay feel warm, peaceful, and unforgettable.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <h6 class="section-title text-start text-primary text-uppercase mb-4">Contact</h6>
+                        <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>123 Street, New York, USA</p>
+                        <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+012 345 67890</p>
+                        <p class="mb-2"><i class="fa fa-envelope me-3"></i>info@example.com</p>
+                        <div class="d-flex pt-2">
+                            <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
+                            <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 col-md-12">
+                        <div class="row gy-5 g-4">
+                            <div class="col-md-6">
+                                <h6 class="section-title text-start text-primary text-uppercase mb-4">Company</h6>
+                                <a class="btn btn-link" href="">About Us</a>
+                                <a class="btn btn-link" href="">Contact Us</a>
+                                <a class="btn btn-link" href="">Privacy Policy</a>
+                                <a class="btn btn-link" href="">Terms & Condition</a>
+                                <a class="btn btn-link" href="">Support</a>
+                            </div>
+                            <div class="col-md-6">
+                                <h6 class="section-title text-start text-primary text-uppercase mb-4">Services</h6>
+                                <a class="btn btn-link" href="">Food & Restaurant</a>
+                                <a class="btn btn-link" href="">Spa & Fitness</a>
+                                <a class="btn btn-link" href="">Sports & Gaming</a>
+                                <a class="btn btn-link" href="">Event & Party</a>
+                                <a class="btn btn-link" href="">GYM & Yoga</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="copyright">
+                    <div class="row">
+                        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                            &copy; <a class="border-bottom" href="#">Happy Rooms</a>, All Right Reserved. 
+							
+							<!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+							  
+                               
+                        </div>
+                        <div class="col-md-6 text-center text-md-end">
+                            <div class="footer-menu">
+                                <a href="">Home</a>
+                                <a href="">Cookies</a>
+                                <a href="">Help</a>
+                                <a href="">FQAs</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
